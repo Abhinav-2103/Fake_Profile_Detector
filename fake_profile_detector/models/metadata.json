@@ -1,0 +1,43 @@
+{
+  "best_model_name": "Random Forest",
+  "features": [
+    "profile pic",
+    "nums/length username",
+    "fullname words",
+    "nums/length fullname",
+    "name==username",
+    "description length",
+    "external URL",
+    "private",
+    "#posts",
+    "#followers",
+    "#follows",
+    "follower_follow_ratio",
+    "posts_per_follower",
+    "low_activity",
+    "bot_pattern"
+  ],
+  "metrics": {
+    "Logistic Regression": {
+      "accuracy": 88.57,
+      "precision": 92.19,
+      "recall": 84.29,
+      "f1": 88.06,
+      "roc_auc": 96.39
+    },
+    "Decision Tree": {
+      "accuracy": 89.29,
+      "precision": 92.31,
+      "recall": 85.71,
+      "f1": 88.89,
+      "roc_auc": 89.29
+    },
+    "Random Forest": {
+      "accuracy": 91.43,
+      "precision": 92.65,
+      "recall": 90.0,
+      "f1": 91.3,
+      "roc_auc": 96.82
+    }
+  }
+}
